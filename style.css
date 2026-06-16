@@ -1,0 +1,344 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    background-color:white;
+}
+.img-box{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    flex-shrink: 0;
+}
+.mg-box img{
+    width: 100%;
+    height: 100%;
+}
+.profile{
+    display: flex;
+    gap:30px;
+    height: 100px;
+    align-items: center;
+    padding-left: 10px;
+
+}
+.profile h2{
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.menu{
+    background-color:#137e6c;
+    width: 80px;
+    height: 100vh;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.menu:hover{
+    transition: 0.5s;
+    width: 260px;
+}
+ul{
+    position: relative;
+    list-style: none;
+    height: 95%;
+}
+ul li a, .active{
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 30px;
+    transition: 0.5s;
+}
+ul li :hover, .active, .data-info .box:hover{
+    background-color:#68d1c0;
+}
+.log-out {
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+}
+.log-out a{
+    background-color: red;
+}
+ul li a i{
+    font-size: 30px;
+}
+.content{
+    height: 100vh;
+    width: 100%;
+    margin: 10px;
+    padding: 5px;
+    background-color:white;
+    flex-grow: 1;
+}
+.title-info {
+background-color:#137e6c;
+height: 60px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 10px;
+}
+.typewriter {
+   display: inline-block;
+   width: 0;
+   font-size: 1.6rem;
+  overflow: hidden; /* Hides text outside the element */
+  border-right: 3px solid white; /* Creates the cursor */
+  white-space: nowrap; /* Keeps the text on a single line */
+  animation:  typing 8s steps(34) infinite,  blink 0.7s infinite;
+  
+}
+@keyframes typing {
+    0% { width: 0; }
+    40% { width: 34ch; }
+    80% { width: 34ch; }
+    100% { width: 0; }
+}
+@keyframes blink {
+    50% { border-color: transparent;}
+    
+}
+
+.footer-info{
+font-size: 25px;
+background-color:#137e6c;
+height: 60px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 10px;
+margin: 5px;
+border-radius: 10px;
+}
+
+.data-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.data-info .box {
+    background-color: #137e6c;
+    height: 80px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 15px;
+    padding: 10px;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+.data-info .box i{
+    font-size: 40px;
+}
+.data-info .box .data{
+    text-align: center;
+}
+.data-info .box span{
+    font-size: 25px;
+}
+
+.tab{
+    background-color:whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.txt-tab{
+    
+    font-size: 25px;
+    padding: 30px 100px;
+    text-align: justify;
+    text-align-last: right;
+    line-height: 1.6;
+}
+.img-tab{
+    margin: 30px;
+    height: 60px;
+    width: 250px;
+}
+.img-tab img{
+    width: 100%;
+    height: 100%;
+
+}
+.txt-tab span{
+    color: #137e6c;
+}
+.box:hover{
+    transform: scale(1.1,1.1);
+    transform: translate(0px,15px);
+    
+}
+
+
+/* Card container design */
+.form-container {
+  background-color: #ffffff;
+  padding: 30px;
+  margin: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 80%;
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333333;
+  text-align: center;
+}
+
+/* Spacing between the fields */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items:flex-end;
+  margin-bottom: 10px;
+ 
+}
+
+/* Label styling */
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #666666;
+  font-weight:700;
+  
+}
+
+/* Text and email input styling */
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #333333;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+  flex: 1;         /* Instructs input to take up all remaining space */
+  min-width: 0;
+}
+
+/* Highlight border color on active focus click */
+.form-group input:focus {
+  border-color: #137e6c;
+  outline: none;
+}
+
+/* Submit button styling */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #137e6c;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 10px;
+}
+
+/* Darken button on hover */
+.submit-btn:hover {
+  background-color: #68d1c0;
+}
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 10px;
+}
+table {
+  width: 80%;
+  margin: 30px 30px;
+}
+th {
+     background-color : #137e6c; 
+ }
+
+td { 
+    background-color : #68d1c0; 
+}
+th,td { 
+    padding:0.7em;
+    text-align: center;   
+          }
+ .tab-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 30px;  
+  margin: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 80%;
+ }         
+.bienvenue {
+    font-size: 1.2rem;
+    color: #137e6c;
+}
+.logout{
+    color:white;
+    margin: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.gauche{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.reg {
+    color: #137e6c;
+    margin: 5px;
+    padding: 5px;
+}
+.demi1 , .demi2 {
+   
+    width: 50%;
+}
+
+.step {
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+}
+.sel{
+     width: 100%;
+  padding: 4px 5px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #333333;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+  flex: 1;         /* Instructs input to take up all remaining space */
+  min-width: 0;
+}
+option{
+    color: #137e6c;
+}
